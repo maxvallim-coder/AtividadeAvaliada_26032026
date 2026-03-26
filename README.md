@@ -1,154 +1,132 @@
-# Sistema Integrado de Gestão de Farmácia “Saúde & Vida”
+# 🏥 Sistema Integrado de Gestão de Farmácia “Saúde & Vida”
 
-A rede de farmácias **Saúde & Vida**, presente em diversas cidades e com unidades de portes distintos, decidiu modernizar completamente seus processos operacionais e administrativos. Embora já utilize sistemas simples para atividades pontuais, como consulta de preços e emissão de notas, a operação diária apresenta uma série de limitações: estoques divergentes entre unidades, dificuldades no registro de vendas, falhas em lançamentos financeiros e ausência de integração entre setores.
+## 📌 Descrição do Projeto
+Este projeto tem como objetivo desenvolver um sistema integrado para gestão de farmácias da rede **Saúde & Vida**, permitindo o controle eficiente das operações administrativas e comerciais.
 
-Para solucionar esses problemas, a diretoria autorizou o desenvolvimento de um **Sistema Integrado de Gestão de Farmácia**, cujo objetivo é controlar de forma centralizada todos os processos relacionados à operação cotidiana: **vendas, estoque, produtos, clientes, compras, contas a pagar, contas a receber e indicadores de desempenho**.  
-
-O novo sistema deverá ser utilizado por atendentes, farmacêuticos, gerentes de unidade e também por setores administrativos da matriz.
-
----
-
-## 1. Operação da Farmácia e Atendimento ao Cliente
-
-No balcão, atendentes realizam vendas de medicamentos e produtos de conveniência. O processo inicia quando um cliente solicita um item, apresentando — quando necessário — receita médica. Os atendentes pesquisam produtos pelo nome, código de barras ou fabricante. Os produtos possuem características como:  
-- descrição  
-- preço de venda  
-- unidade de medida  
-- fabricante  
-
-Uma vez encontrado o produto, o atendente informa a quantidade desejada. O sistema deve verificar se a quantidade existe no estoque daquela unidade, bem como informar valores atualizados. Caso o cliente não possua cadastro, o atendente poderá registrá-lo rapidamente, permitindo vincular compras ao seu histórico.
-
-Alguns clientes realizam compras à vista; outros, especialmente empresas conveniadas ou clientes recorrentes, fazem compras a prazo, o que exige o registro automático em **contas a receber**, com controle de vencimentos e status (Aberta, Recebida, Atrasada).
-
-Ao final de cada venda, o sistema deve emitir um comprovante contendo detalhes da operação.
+O sistema visa substituir processos manuais por uma solução digital, integrando setores como vendas, estoque e financeiro.
 
 ---
 
-## 2. Gestão de Estoque e Produtos
+## 🎯 Objetivo do Sistema
+O sistema deve:
 
-Cada farmácia mantém seu próprio estoque, contendo a quantidade disponível de cada produto. Os estoques nem sempre estão alinhados com as vendas, pois hoje as atualizações são feitas manualmente, o que frequentemente gera divergências.
-
-Com o novo sistema, cada unidade deve ter seu estoque atualizado **automaticamente** após qualquer:
-
-- venda  
-- devolução  
-- perda  
-- transferência  
-- reposição após compra  
-
-Além disso:
-
-- compras feitas aos fornecedores devem alimentar o estoque;  
-- produtos sem estoque não podem ser vendidos;  
-- o sistema deve alertar quando um produto estiver abaixo de um nível mínimo;  
-- gerentes podem cadastrar novos produtos ou atualizar informações.
+- Aumentar a eficiência do atendimento  
+- Garantir integridade no controle de estoque  
+- Reduzir erros manuais  
+- Integrar vendas, compras e financeiro  
+- Fornecer dados confiáveis para tomada de decisão  
 
 ---
 
-## 3. Compras e Fornecedores
+## 👥 Usuários do Sistema
 
-A rede compra produtos de diversos fornecedores. Cada compra deve registrar:
+O sistema será utilizado por diferentes perfis:
 
-- produto adquirido  
-- quantidade  
-- data  
-- valor total  
-- fornecedor  
-- unidade da farmácia que está recebendo  
-
-Após uma compra, o estoque da unidade deve ser atualizado e o setor financeiro deve registrar o valor correspondente em **contas a pagar**, com datas de vencimento e status (Aberta, Paga, Atrasada).
+- **Atendentes**: realizam vendas e cadastro de clientes  
+- **Farmacêuticos**: validam receitas e autorizam vendas controladas  
+- **Gerentes**: gerenciam produtos, estoque e preços  
+- **Administradores**: controlam usuários e permissões  
 
 ---
 
-## 4. Contas a Pagar e Contas a Receber
+## 🧩 Funcionalidades do Sistema
 
-O novo sistema deve permitir o acompanhamento financeiro de cada unidade.
-
-### Contas a Receber  
-Originam-se principalmente de vendas a prazo ou convênios.  
-Cada lançamento deve conter:
-- descrição  
-- valor  
-- data de vencimento  
-- data de recebimento  
-- status (Aberta, Recebida, Atrasada)
-
-### Contas a Pagar  
-Incluem pagamentos de fornecedores, despesas da unidade, impostos e serviços.  
-Cada lançamento deve conter:
-- descrição  
-- valor  
-- data de vencimento  
-- data de pagamento  
-- status (Aberta, Paga, Atrasada)
-
-O setor financeiro deve ser capaz de consultar facilmente lançamentos em aberto, atrasados e pagos, além de gerar relatórios.
+### 🛒 1. Vendas e Atendimento
+- Registro de vendas de medicamentos e produtos  
+- Busca de produtos por nome, código ou código de barras  
+- Verificação de receita médica quando necessário  
+- Cadastro rápido de clientes  
+- Controle de vendas a prazo  
+- Emissão de comprovante de venda  
 
 ---
 
-## 5. Relatórios e Indicadores
-
-A matriz deseja ter acesso a relatórios como:
-
-- produtos mais vendidos  
-- estoque por unidade  
-- vendas totais por dia, semana e mês  
-- total comprado por fornecedor  
-- contas a pagar e a receber em aberto ou vencidas  
-- produtos comprados mas ainda não estocados  
-- produtos que nunca foram vendidos  
-
-Esses relatórios serão usados para decisões estratégicas e auditorias internas.
+### 📦 2. Gestão de Estoque
+- Controle de quantidade de produtos  
+- Atualização automática após:
+  - vendas  
+  - devoluções  
+  - perdas  
+  - transferências  
+- Alerta de estoque mínimo  
+- Cadastro e atualização de produtos  
 
 ---
 
-## 6. Perfis de Usuários e Permissões
-
-O sistema será utilizado por diferentes perfis de usuários, cada um com funções específicas:
-
-- **Atendente:** registra vendas, consulta produtos e identifica clientes.  
-- **Farmacêutico:** valida receitas e autoriza vendas controladas.  
-- **Gerente:** cadastra produtos, aprova preços e ajusta estoque.  
-- **Financeiro:** controla contas a pagar/receber e gera demonstrativos.  
-- **Administrador:** administra usuários, permissões e parâmetros gerais.
-
-Cada operação possui restrições de acesso conforme a função do usuário.
+### 🚚 3. Compras e Fornecedores
+- Registro de compras de produtos  
+- Associação com fornecedores  
+- Atualização automática do estoque  
+- Integração com contas a pagar  
 
 ---
 
-## 7. Integração de Processos
+### 💰 4. Financeiro
 
-Vários processos devem estar integrados, como por exemplo:
+#### Contas a Receber
+- Geradas por vendas a prazo ou convênios  
+- Controle de vencimentos  
+- Status:
+  - Aberta  
+  - Recebida  
+  - Atrasada  
 
-- **Venda** → inclui etapas de identificar cliente, consultar produto, verificar estoque, registrar itens e finalizar operação.  
-- **Venda a prazo** → estende a venda comum adicionando o registro em contas a receber.  
-- **Compra** → inclui atualização de estoque e lançamento em contas a pagar.  
-- **Tratamento de exceções** → estoque insuficiente, produto inexistente, cliente não cadastrado etc.
-
-Essas relações deverão ser modeladas pelos alunos utilizando **<<include>>** e **<<extend>>** quando apropriado.
-
----
-
-## 8. Objetivo do Sistema
-
-A Saúde & Vida espera que o novo sistema:
-
-- aumente a eficiência do atendimento,  
-- assegure integridade no controle de estoque,  
-- reduza erros manuais,  
-- integre vendas, compras e financeiro,  
-- forneça dados confiáveis para tomada de decisão.
+#### Contas a Pagar
+- Pagamentos a fornecedores e despesas  
+- Controle de vencimento e pagamento  
+- Status:
+  - Aberta  
+  - Paga  
+  - Atrasada  
 
 ---
 
-# Entrega do Projeto
+### 📊 5. Relatórios
+O sistema deve gerar relatórios como:
 
-Os alunos deverão:
+- Produtos mais vendidos  
+- Situação do estoque  
+- Vendas por período  
+- Compras por fornecedor  
+- Contas a pagar e receber  
+- Produtos sem venda  
 
-1. Criar um arquivo **NOMEALUNO_RA.md** contendo toda a modelagem solicitada na avaliação, considerando o template **AVALIACAO.md** que está em /docs.  
-2. Organizar o conteúdo de maneira clara e bem estruturada.  
-3. Enviar o arquivo por meio de **Pull Request (PR)** no repositório da disciplina.
+---
 
+### 🔐 6. Controle de Acesso
+O sistema deve possuir controle de permissões baseado no tipo de usuário.
+
+---
+
+### 🔗 7. Integração de Processos
+O sistema deve integrar automaticamente:
+
+- Vendas → Estoque → Financeiro  
+- Compras → Estoque → Contas a pagar  
+- Vendas a prazo → Contas a receber  
+
+---
+
+## 🧠 Regras de Negócio
+
+- Produtos sem estoque não podem ser vendidos  
+- Toda venda deve gerar um comprovante  
+- Vendas a prazo geram contas a receber  
+- Compras atualizam automaticamente o estoque  
+- Sistema deve alertar estoque mínimo  
+- Apenas farmacêuticos podem validar receitas  
+
+---
+
+## 🛠️ Tecnologias
+Projeto focado em modelagem e documentação de sistema.
+
+---
+
+## 🚀 Execução
+Este projeto tem caráter acadêmico e não possui execução prática, sendo voltado à documentação e modelagem de sistema.
+
+---
 # Avaliação
 
 - Regras de negócio: mínimo 5.
