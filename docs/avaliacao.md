@@ -99,5 +99,3 @@ Para **cada caso de uso**, utilize o template abaixo:
 ---
 
 > Repita essa estrutura para **todos os seus casos de uso** (mínimo 10).
-
-
