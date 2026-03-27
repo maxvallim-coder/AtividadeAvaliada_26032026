@@ -12,7 +12,7 @@ Este MVP foi desenhado para organizar a base operacional da farmácia, focando e
 
 - **O que está dentro do MVP:** Cadastro de itens e clientes, frente de caixa (PDV), baixa automática de mercadoria, conferência de receitas e gestão financeira de pagamentos e recebimentos.
 - **O que está fora do MVP:** Sistemas de fidelidade/pontuação e relatórios estatísticos complexos de BI.
-- **Por que você fez essas escolhas:** Foquei na integração Estoque-Venda-Financeiro porque é onde a rede Saúde & Vida mais perde informações e dinheiro atualmente.
+- **Por que você fez essas escolhas:** Escolhi focar no financeiro porque percebi que muitas farmácias de bairro perdem o controle do 'caderninho' de clientes antigos, e o sistema resolve isso com o UC05
 
 ---
 
@@ -23,16 +23,18 @@ Este MVP foi desenhado para organizar a base operacional da farmácia, focando e
 **RN03 — Restrição de Crédito:** Clientes que possuem parcelas vencidas ficam automaticamente bloqueados para novas compras na modalidade "A Prazo".  
 **RN04 — Entrada de Mercadoria:** Ao registrar uma nota de fornecedor, o estoque deve ser atualizado e o boleto gerado no Contas a Pagar simultaneamente.  
 **RN05 — Justificativa de Perdas:** Retiradas de estoque por vencimento ou avaria exigem uma justificativa por escrito e aprovação do gerente.
+**RN06 — Medicamentos genéricos têm desconto automático de 10% se o cliente levar 3 ou mais unidades.
+**RN07 — Vendas acima de R$ 50,00 permitem o agendamento de entrega em um raio de 5km. 
 
 ---
 
 # 3. Requisitos Funcionais (mínimo: 8)
 
-**RF01 —** Cadastro de produtos com nome, preço, fornecedor e nível de estoque crítico.  
+**RF01 —** Registro de Itens com Alerta de Vencimento Próximo. 
 **RF02 —** Baixa automática no saldo de estoque assim que a venda é confirmada no PDV.  
 **RF03 —** Interface para cadastro rápido de clientes diretamente na tela de vendas.  
 **RF04 —** Registro automático de parcelas no Contas a Receber para vendas feitas no carnê ou prazo.  
-**RF05 —** Alerta visual no sistema quando um produto atinge a quantidade mínima de segurança.  
+**RF05 —** Monitoramento de Gôndola e Estoque de Segurança.  
 **RF06 —** Módulo para importação e registro de mercadorias via nota fiscal.  
 **RF07 —** Emissão de relatório de fechamento de caixa e ranking de produtos mais vendidos.  
 **RF08 —** Função de transferência de itens entre diferentes unidades da mesma rede.
