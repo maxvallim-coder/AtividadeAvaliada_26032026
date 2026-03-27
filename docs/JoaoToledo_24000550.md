@@ -82,11 +82,36 @@ Liste os RNFs do sistema conforme seu MVP.
 
 # 5. Casos de Uso (mínimo: 10)
 ### Inserir **diagrama de casos de uso geral**, demonstrando claramente:
-- os 10 casos
-- relação entre eles e atores
-- pelo menos 3 includes
-- pelo menos 3 extends
+**UC01 — Cadastrar Produto**  
+Ator: Gerente  
 
+**UC02 — Consultar Produto**  
+Ator: Atendente  
+
+**UC03 — Cadastrar Cliente**  
+Ator: Atendente  
+
+**UC04 — Consultar Cliente**  
+Ator: Atendente  
+
+**UC05 — Realizar Venda**  
+Ator: Atendente  
+
+**UC06 — Verificar Estoque**  
+Ator: Sistema  
+
+**UC07 — Atualizar Estoque**  
+Ator: Sistema  
+
+**UC08 — Registrar Venda a Prazo**  
+Ator: Atendente  
+
+**UC09 — Registrar Compra**  
+Ator: Gerente  
+
+**UC10 — Gerar Conta a Receber**  
+Ator: Sistema  
+![alt text](image.png)
 ---
 
 # 6. Documentação dos Casos de Uso
