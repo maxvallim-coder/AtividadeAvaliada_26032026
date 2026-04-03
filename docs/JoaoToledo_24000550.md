@@ -46,8 +46,6 @@ Liste e descreva **cada RN** de forma clara.
 
 **RN05 —** O sistema deve manter o histórico de clientes para permitir o vínculo das vendas realizadas.
 
-(Adicione mais se quiser.)
-
 ---
 
 # 3. Requisitos Funcionais
@@ -61,8 +59,6 @@ Liste e descreva **cada RN** de forma clara.
 **RF07 —** O sistema deve permitir o registro de compras de produtos com fornecedores.
 **RF08 —** O sistema deve atualizar o estoque automaticamente após o registro de uma compra.
 
-(Adicione mais se quiser.)
-
 ---
 
 # 🛡 4. Requisitos Não Funcionais (mínimo: 4)
@@ -75,8 +71,6 @@ Liste os RNFs do sistema conforme seu MVP.
 **RNF03 —** O sistema deve estar disponível durante o horário de funcionamento da farmácia, com mínima ocorrência de falhas.
 
 **RNF04 —** O sistema deve possuir uma interface simples e fácil de usar, permitindo que atendentes realizem vendas sem dificuldade.
-
-(Adicione mais se quiser.)
 
 ---
 
